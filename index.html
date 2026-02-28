@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Dummy Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="intro">
+        <h1>Dummy Calculator</h1>
+        <h3>This is a simple calculator.</h3>
+    </div>
+
+    <h1>Let's calculate together </h1>
+
+    <div class="calculator">
+        <input type="text" id="num1" placeholder="Enter first number">
+        <div class="cal-buttons">
+            <div class="operators">
+                <button class="operators-btn" onclick="calculateSum('+')">+</button>
+                <button class="operators-btn" onclick="calculateSum('-')">-</button>
+            </div>
+            <div class="operators">
+                <button class="operators-btn" onclick="calculateSum('*')">*</button>
+                <button class="operators-btn" onclick="calculateSum('/')">/</button>
+            </div>
+        </div>
+        <input type="text" id="num2" placeholder="Enter second number">
+        </div>
+    <h2 id="result"></h2>
+    <button id="clear-btn" onclick="document.getElementById('result').innerText = ''">Clear</button>
+    
+    <script src="index.js">
+    </script>
+
+</body>
+
+</html>
